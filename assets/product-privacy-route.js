@@ -1,0 +1,1 @@
+(()=>{function route(){const m=location.hash.match(/^#(de|en)(?:-[0-9]+)?$/);if(m)location.replace('/'+m[1]+'/privacy.html'+location.search+location.hash)}route();addEventListener('hashchange',route)})();
